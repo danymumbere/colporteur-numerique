@@ -1,0 +1,137 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Colporteur Numérique — Studio de versets WhatsApp</title><meta name="description" content="Créez en 30 s des visuels bibliques 9:16 prêts pour WhatsApp, avec versets et micro-tracts apologétiques, sans consommer de données."><meta name="keywords" content="versets, WhatsApp, canvas, apologétique, Afrique francophone, visuels, hors connexion, évangile"><link rel="canonical" href="https://danymumbere.github.io/colporteur-numerique/"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0a7d6c"><meta property="og:type" content="website"><meta property="og:site_name" content="The Lamp's Mark"><meta property="og:title" content="Colporteur Numérique — Studio de versets WhatsApp"><meta property="og:description" content="Créez en 30 s des visuels bibliques 9:16 prêts pour WhatsApp, avec versets et micro-tracts apologétiques, sans consommer de données."><meta property="og:url" content="https://danymumbere.github.io/colporteur-numerique/"><meta property="og:image" content="https://danymumbere.github.io/colporteur-numerique/og.svg"><meta property="og:image:alt" content="Colporteur Numérique — Studio de versets WhatsApp"><meta property="og:locale" content="fr_FR"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Colporteur Numérique — Studio de versets WhatsApp"><meta name="twitter:description" content="Créez en 30 s des visuels bibliques 9:16 prêts pour WhatsApp, avec versets et micro-tracts apologétiques, sans consommer de données."><meta name="twitter:image" content="https://danymumbere.github.io/colporteur-numerique/og.svg"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Colporteur Numérique — Studio de versets WhatsApp","description":"Créez en 30 s des visuels bibliques 9:16 prêts pour WhatsApp, avec versets et micro-tracts apologétiques, sans consommer de données.","url":"https://danymumbere.github.io/colporteur-numerique/","applicationCategory":"LifestyleApplication","inLanguage":"fr","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"creator":{"@type":"Organization","name":"The Lamp's Mark","url":"https://thelampsmark.pages.dev/"}}</script><link rel="stylesheet" href="style.css"></head><body><div id="offline-badge" data-feature="hors-connexion" aria-live="polite">Mode local — aucune donnée envoyée</div>
+<div id="status-msg" data-feature="accessibilite-mobile" aria-live="polite">Application prête.</div>
+
+
+  <h1>Colporteur Numérique</h1>
+  <nav class="app-nav" aria-label="Navigation principale">
+    <button id="nav-accueil" data-feature="accueil-utile" class="active">Accueil</button>
+    <button id="nav-studio" data-feature="studio-canvas">Studio</button>
+    <button id="nav-versets" data-feature="versets-recherche">Versets</button>
+    <button id="nav-apologetique" data-feature="apologetique-contextuelle">Apologétique</button>
+    <button id="nav-modeles" data-feature="modeles-instantanes">Modèles</button>
+    <button id="nav-guide" data-feature="guide-utilisation">Guide</button>
+  </nav>
+
+
+<main>
+  <!-- Page Accueil -->
+  <section id="page-accueil" class="page active">
+    <h2>Bienvenue sur le Colporteur Numérique</h2>
+    <p>Composez et téléchargez instantanément des visuels d’apologétique et de versets bibliques pour vos statuts WhatsApp.</p>
+    <div class="card">
+      <h3>Verset du jour</h3>
+      <div id="home-verse-day" data-feature="accueil-utile">Chargement du verset du jour…</div>
+      <button id="home-start" data-feature="accueil-utile">Créer mon visuel</button>
+      <button id="btn-random" data-feature="accueil-utile">Inspiration aléatoire</button>
+    </div>
+  </section>
+
+  <!-- Page Studio -->
+  <section id="page-studio" class="page">
+    <h2>Studio Graphique 9:16</h2>
+    <div class="studio-layout">
+      <div class="studio-controls">
+        <div class="control-group">
+          <label for="text-verse">Texte du verset</label>
+          <textarea id="text-verse" data-feature="studio-canvas" placeholder="Entrez le verset..."></textarea>
+        </div>
+        <div class="control-group">
+          <label for="text-reference">Référence biblique</label>
+          <input type="text" id="text-reference" data-feature="studio-canvas" placeholder="Ex: Jean 3:16" />
+        </div>
+        <div class="control-group">
+          <label for="text-message">Message ou accroche</label>
+          <textarea id="text-message" data-feature="studio-canvas" placeholder="Réflexion ou appel..."></textarea>
+        </div>
+        <div class="control-row">
+          <div class="control-group">
+            <label for="theme-select">Thème visuel</label>
+            <select id="theme-select" data-feature="studio-canvas">
+              <option value="classic">Classique Doré</option>
+              <option value="nature">Forêt Sereine</option>
+              <option value="sunset">Crépuscule Africain</option>
+              <option value="midnight">Nuit Étoilée</option>
+            </select>
+          </div>
+          <div class="control-group">
+            <label for="font-size">Taille du texte</label>
+            <input type="range" id="font-size" data-feature="studio-canvas" min="24" max="64" value="38" />
+          </div>
+        </div>
+        <div class="control-row">
+          <div class="control-group">
+            <label for="align-select">Alignement</label>
+            <select id="align-select" data-feature="studio-canvas">
+              <option value="center">Centré</option>
+              <option value="left">Gauche</option>
+            </select>
+          </div>
+          <div class="control-group">
+            <label for="bg-select">Fond</label>
+            <select id="bg-select" data-feature="studio-canvas">
+              <option value="gradient">Dégradé subtil</option>
+              <option value="solid">Couleur unie sombre</option>
+              <option value="texture">Texture géométrique</option>
+            </select>
+          </div>
+        </div>
+        <div class="studio-actions">
+          <button id="btn-download" data-feature="export-png">Télécharger PNG</button>
+          <button id="btn-share" data-feature="partage-natif">Partager</button>
+          <button id="btn-copy" data-feature="partage-natif">Copier le texte</button>
+          <button id="btn-reset" data-feature="persistance-locale">Réinitialiser</button>
+        </div>
+      </div>
+      <div class="studio-preview-wrapper">
+        <div id="canvas-preview" data-feature="studio-canvas"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Page Versets -->
+  <section id="page-versets" class="page">
+    <h2>Bibliothèque de Versets</h2>
+    <div class="filter-bar">
+      <input type="text" id="verse-search" data-feature="versets-recherche" placeholder="Rechercher un verset ou un thème..." />
+      <select id="verse-category" data-feature="versets-recherche">
+        <option value="">Toutes les catégories</option>
+      </select>
+    </div>
+    <ul id="verse-list" data-feature="versets-recherche" class="item-list"></ul>
+  </section>
+
+  <!-- Page Apologétique -->
+  <section id="page-apologetique" class="page">
+    <h2>Apologétique Contextuelle</h2>
+    <p>Réponses bibliques adaptées aux questions fréquentes en Afrique francophone.</p>
+    <div class="filter-bar">
+      <select id="apolo-filter" data-feature="apologetique-contextuelle">
+        <option value="">Tous les thèmes</option>
+      </select>
+    </div>
+    <ul id="apolo-list" data-feature="apologetique-contextuelle" class="item-list"></ul>
+  </section>
+
+  <!-- Page Modèles -->
+  <section id="page-modeles" class="page">
+    <h2>Modèles Visuels Instantanés</h2>
+    <p>Sélectionnez un préréglage pour habiller instantanément votre message.</p>
+    <ul id="template-list" data-feature="modeles-instantanes" class="template-grid"></ul>
+  </section>
+
+  <!-- Page Guide -->
+  <section id="page-guide" class="page">
+    <h2>Guide d’utilisation & Transparence</h2>
+    <div id="guide-content" data-feature="guide-utilisation">
+      <h3>3 étapes simples</h3>
+      <ol>
+        <li>Choisissez un verset ou une question apologétique, ou écrivez votre texte.</li>
+        <li>Personnalisez le thème, la police et le fond dans le Studio 9:16 en direct.</li>
+        <li>Téléchargez l’image PNG haute résolution et partagez-la sur votre statut WhatsApp.</li>
+      </ol>
+      <h3>Confidentialité et hors connexion</h3>
+      <p>L’application fonctionne entièrement dans votre navigateur. Aucune donnée n’est envoyée vers un serveur externe. Vos brouillons sont sauvegardés localement.</p>
+    </div>
+  </section>
+</main>
+<footer class="tlm"><p>Créé par <a href="https://thelampsmark.pages.dev/" target="_blank" rel="noopener">The Lamp's Mark</a></p><p>Cette application est gratuite. Pour la soutenir : mobile money Africell <strong>0906253050</strong></p><p><a href="https://wa.me/?text=Colporteur%20Num%C3%A9rique%20%E2%80%94%20Studio%20de%20versets%20WhatsApp%20https%3A%2F%2Fdanymumbere.github.io%2Fcolporteur-numerique%2F" target="_blank" rel="noopener">Partager sur WhatsApp</a> · <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdanymumbere.github.io%2Fcolporteur-numerique%2F" target="_blank" rel="noopener">Facebook</a> · <button type="button" id="tlm-share">Partager</button></p></footer><script>document.getElementById('tlm-share').onclick=()=>navigator.share?navigator.share({title:document.title,url:location.href}):navigator.clipboard.writeText(location.href).then(()=>alert('Lien copié'))</script><script type="module" src="js/app.js"></script></body></html>
